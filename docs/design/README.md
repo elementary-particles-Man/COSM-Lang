@@ -8,8 +8,9 @@
 
 | 分類 | 文書名 | パス | 状態 | 備考 |
 |---|---|---|---|---|
-| 正本候補 | COSM-Lang総合基本設計書 Rev.0 Draft | 未登録 | 担当ADMINから受領待ち（未登録・未承認） | 正式承認されていない |
-| 正本候補 | COSM-Lang総合詳細設計書 | 未作成 | 未作成（未着手） | 完成済みではない |
+| 正本候補 | COSM-Lang総合基本設計書 Rev.0 Draft | `./COSM-Lang-Basic-Design-Rev0-Draft.md` | **登録済み・承認前ドラフト** | `COSM-LANG-BD` / 2026-12-16 JST / 監査対象 |
+| 正本候補 | COSM-Lang総合開発ロードマップ Rev.0 Draft | `./COSM-Lang 総合開発ロードマップ.md` | **登録済み・承認前ドラフト** | 2026-12-22 / P0〜P∞・監査対象 |
+| 正本候補 | COSM-Lang総合詳細設計書 | 未作成 | 未作成（未着手） | Rev.1 承認後に着手 |
 | 既存整理文書 | COSM-Lang-Basic-Design-v1.md | `../cosm-lang/COSM-Lang-Basic-Design-v1.md` | 参考・整理v1 | 正本ではない |
 | 既存整理文書 | COSM-LangP-Detailed-Design-v1.md | `../cosm-lang/COSM-LangP-Detailed-Design-v1.md` | COSM-LangP詳細設計整理v1 | 正本ではない |
 | 既存整理文書 | COSM-Lang-Implementation-Status-v1.md | `../cosm-lang/COSM-Lang-Implementation-Status-v1.md` | 現行実装状態管理書 | 正本ではない |
