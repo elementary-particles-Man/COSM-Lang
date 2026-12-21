@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+
+      - name: Run workspace tests
+        run: cargo test --workspace --locked
+
+      - name: Run clippy
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+
+      - name: Verify bootstrap vectors
+        run: python3 tests/interop/verify_bootstrap_vectors.py
+
+      - name: Verify encrypted fragment vectors
+        run: python3 tests/interop/verify_encrypted_fragment_vectors.py
+
+      - name: Verify Manifest v2 SHA-256 hashes
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, sys
+          with open("docs/spec/tables/thp-tcp-pig-dictionary-manifest-v2.json") as f:
+              m = json.load(f)
+          ng = 0
+          for path, expected in m["files"]:
+              actual = hashlib.sha256(open(path, "rb").read()).hexdigest()
+              if actual != expected:
+                  print(f"MISMATCH: {path} expected={expected} actual={actual}")
+                  ng += 1
+          print(f"manifest_v2_files={len(m['files']) - ng}/{len(m['files'])} ng={ng}")
+          sys.exit(0 if ng == 0 else 1)
+          PY

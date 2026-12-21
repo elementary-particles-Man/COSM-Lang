@@ -1,5 +1,7 @@
 [workspace]
+resolver = "3"
 members = [
+    "src/cosm_langp",
     "src/thp_tcp_translator",
 ]
 
