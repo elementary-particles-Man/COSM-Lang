@@ -58,7 +58,6 @@ codex/
 # Rust build artifacts
 /target/
 **/target/
-/Cargo.lock
 
 # Rust workspace artifacts
 *.rs.bk
