@@ -23,6 +23,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install Python test dependencies
+        run: python3 -m pip install --upgrade cryptography
+
       - name: Check formatting
         run: cargo fmt --all -- --check
 
