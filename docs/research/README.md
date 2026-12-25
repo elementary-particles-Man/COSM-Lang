@@ -1,5 +1,9 @@
 # 研究対象一覧
 
+## 研究課題・評価計画台帳
+
+- [COSM-Lang-Research-Agenda-v1.md](./COSM-Lang-Research-Agenda-v1.md)（RS-01〜RS-10、Draft）
+
 ## 言語研究対象
 
 | 項目 | 基本設計 | 詳細設計 | 研究 | 実装 |

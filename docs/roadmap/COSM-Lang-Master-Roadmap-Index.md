@@ -27,5 +27,5 @@
 
 ## 3. 対応関係
 
-- R0〜R9 と P0〜P∞ の対応関係は、Rev.0 Draft 受領後に確定・マッピングする。
-- 受領前は、対応を推測・記載しない。
+- 既存 R0〜R9 と新 P0〜P∞ の対応マッピング案（Draft）: [COSM-Lang-Roadmap-R-to-P-Mapping.md](./COSM-Lang-Roadmap-R-to-P-Mapping.md)
+- 承認前ドラフトであり、既存 R 工程の PASS で新 Phase の完了条件を代替しない。
