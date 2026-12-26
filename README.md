@@ -16,7 +16,7 @@ wire形式、Token番号、暗号契約、辞書形式、意味定義、履歴�
 
 ## 主要入口
 
-- `docs/design/README.md`（Rev.0 / Rev.1 Draft・P2詳細設計ドラフト索引）
+- `docs/design/README.md`（Rev.0 / Rev.1差分資料 / Rev.1.1受領待ち / 統合ドラフト・対照表索引）
 - `docs/spec-drafts/THP-TCP-v1.0.3-Freedom-Boundary-Proposal.md`（`v1.0.3` 適用境界提案）
 - `docs/roadmap/COSM-Lang-Master-Roadmap-Index.md`（P0〜P∞・R0〜R9対応表）
 - `docs/architecture/COSM-Lang-Architecture-Index.md`

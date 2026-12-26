@@ -2,7 +2,8 @@
 
 ## 研究課題・評価計画台帳
 
-- [COSM-Lang-Research-Agenda-v1.md](./COSM-Lang-Research-Agenda-v1.md)（RS-01〜RS-10、Draft）
+- [COSM-Lang-Research-Agenda-v2.md](./COSM-Lang-Research-Agenda-v2.md)（RS-01〜RS-14、Draft・現行最新）
+- [COSM-Lang-Research-Agenda-v1.md](./COSM-Lang-Research-Agenda-v1.md)（RS-01〜RS-10、Draft・保全）
 
 ## 言語研究対象
 

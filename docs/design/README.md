@@ -8,8 +8,13 @@
 
 | 分類 | 文書名 | パス | 状態 | 備考 |
 |---|---|---|---|---|
+| 正本候補 | COSM-Lang総合基本設計書 Rev.1.1 Draft（ADMIN作成） | 未配置 | **受領待ち・正本候補枠** | 基本設計の正本候補はこちら（Rev.1とは別管理） |
+| 改訂差分資料 | COSM-Lang総合基本設計書 Rev.1 Draft（Glimmer作成） | `./COSM-Lang-Basic-Design-Rev1-Draft.md` | **保全・改訂差分資料（正本ではない）** | `eaa3f5b` / ADMIN Rev.1.1と混同禁止 |
+| 正本候補 | COSM-Lang総合詳細設計書 Rev.0 Draft（ADMIN作成） | 未配置 | **受領待ち** | 配置後に統合ドラフトと正式照合 |
+| 継承資料 | 統括04 開発継承バトン（2026-12-25） | 未配置 | **受領待ち** | PH/Relay/CLEAR分界の最終照合元 |
+| 統合ドラフト | COSM-Lang 詳細設計統合ドラフト | `./COSM-Lang-Detailed-Design-Consolidation-Draft.md` | Draft（未承認・ADMIN原本受領待ち） | 11必須論点・5/6/9非固定整理 |
+| 対照表 | P2 設計差分・矛盾・採否対照表 | `./COSM-Lang-P2-Diff-Conflict-Matrix.md` | Draft（未承認・ADMIN原本受領待ち） | 正本管理ルール・矛盾対照 |
 | 正本候補 | COSM-Lang総合基本設計書 Rev.0 Draft | `./COSM-Lang-Basic-Design-Rev0-Draft.md` | **登録済み・承認前ドラフト** | `COSM-LANG-BD` / 2026-12-16 JST / 監査対象 |
-| 正本候補 | COSM-Lang総合基本設計書 Rev.1 Draft | `./COSM-Lang-Basic-Design-Rev1-Draft.md` | **登録済み・承認前ドラフト** | P0監査・P0-03 MLA照合反映版 |
 | 正本候補 | COSM-Lang総合開発ロードマップ Rev.0 Draft | `./COSM-Lang 総合開発ロードマップ.md` | **登録済み・承認前ドラフト** | 2026-12-22 / P0〜P∞・監査対象 |
 | 詳細設計ドラフト | P2-01 論理データ構造ドラフト | `./detailed/P2-01-Logical-Data-Model-Draft.md` | Draft（未承認・未実装） | WORD / ATTRIBUTE / 任意階層 |
 | 詳細設計ドラフト | P2-02/03/04 辞書・制御・意味世代ドラフト | `./detailed/P2-02-03-04-Dict-Control-Generation-Draft.md` | Draft（未承認・未実装） | NS0〜NS2+ / 6論理制御 / HOT-WARM-COLD |
